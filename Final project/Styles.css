@@ -1160,6 +1160,8 @@ main {
     height: auto;
     object-fit: contain;
     opacity: 55%;
+    background-color: transparent;
+    background: transparent;
 }
 
 /* Card back */
