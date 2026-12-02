@@ -700,8 +700,31 @@ main {
 /*to make the navigation go up*/
 .collected-navigation {
     margin-top: -15px;
+    display: flex;
+    gap: 15px;
 }
 
+.collected-navigation p {
+    font-family: "Bungee Tint", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+}
+
+/*Size of the buttons*/
+.collected-navigation a {
+    font-family: 'Roboto', sans-serif;
+    padding: 14px 28px;
+    font-size: 17px;
+    font-weight: 600;
+    min-width: 120px;
+    text-align: center;
+}
 
 /*position for when the page 3 is smaller */
 @media (max-width: 900px) {
@@ -1200,7 +1223,6 @@ main {
 /* Navigation link */
 .connecting-navigation a {
     font-family: "Love Ya Like A Sister", cursive;
-    ;
     color: #372020;
     text-decoration: none;
     background-color: #9bc1ff;
