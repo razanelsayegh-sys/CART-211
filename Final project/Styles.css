@@ -1140,6 +1140,7 @@ main {
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    flex-grow: 1;
 
     /*to hide the back side(words)*/
     backface-visibility: hidden;
@@ -1160,8 +1161,6 @@ main {
     height: auto;
     object-fit: contain;
     opacity: 55%;
-    background-color: transparent;
-    background: transparent;
 }
 
 /* Card back */
@@ -2143,6 +2142,13 @@ main {
     /*To make the box wider and taller*/
     width: 280px;
     min-height: 120px;
+}
+
+/*Styling the hints to click*/
+.popup .hint {
+    color: #372020;
+    font-size: 12px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 /*The Hidden Message*/
