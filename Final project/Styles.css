@@ -2122,20 +2122,20 @@ main {
 
 .popup-three {
     background-color: #e5f77b;
-    /*Places the box 12% from the top of the parent*/
-    top: 62%;
-    /*Places the box 35% from the left of the parent*/
-    left: 35%;
+    /*Places the box 62% from the top of the parent*/
+    top: 55%;
+    /*Places the box 45% from the left of the parent*/
+    left: 45%;
 
     /*To make the box wider and taller*/
     width: 290px;
-    min-height: 180px;
+    min-height: 100px;
 }
 
 .popup-four {
     background-color: #ff3035;
     /*Places the box 12% from the top of the parent*/
-    top: 25%;
+    top: 15%;
     /*Places the box 35% from the left of the parent*/
     left: 25%;
 
@@ -2157,8 +2157,8 @@ main {
 .popup-message {
     /*To make the message not appear*/
     display: none;
-    font-size: 10px;
-    font-family: 'Courier New', Courier, monospace;
+    font-size: 15px;
+    font-family: 'Audiowide', Courier, monospace;
 }
 
 /*When the box is clicked and style it afeter it appears*/
@@ -2184,7 +2184,7 @@ has the "active" in the javascript page class*/
     /*Adding space inside each notofication (vertical and horizontal*/
     padding: 5px 15px;
     /* background of the alert box */
-    background-color: #ece9bc;
+    background-color: #4d79e6;
     /* Color of the text inside */
     color: #372020;
     font-family: 'Love Ya Like A Sister', cursive;
@@ -2210,11 +2210,21 @@ has the "active" in the javascript page class*/
 .alert-two {
     top: 85%;
     left: 12%;
+
 }
 
 .alert-three {
     bottom: 25%;
     right: 15%;
+}
+
+.alert-four {
+    /*To make the box wider and taller*/
+    width: 280px;
+    min-height: 50px;
+
+    top: 30%;
+    left: 3.5%;
 }
 
 /*THE NAVIGATION BUTTON*/
@@ -2231,7 +2241,6 @@ has the "active" in the javascript page class*/
 }
 
 .collected-navigation p {
-    color: #9bc1ff;
     font-size: 9px;
     letter-spacing: 1px;
     text-align: left;
@@ -2243,12 +2252,13 @@ has the "active" in the javascript page class*/
 /* Styles the navigation link as a button. */
 
 .collected-navigation a {
+    font-family: 'Audiowide', sans-serif;
     font-size: 13px;
     padding: 18px 25px;
     text-align: center;
     text-decoration: none;
-    color: #372020;
-    background-color: #ece9bc;
+    color: #fd3e3e;
+    background-color: #e9bcec;
     transition: transform 0.3s ease, background-color 0.3s ease;
     border-radius: 40px;
 }
@@ -2260,6 +2270,7 @@ has the "active" in the javascript page class*/
     color: #372020;
     transform: translateY(-3px);
 }
+
 
 
 /*****PAGE 10******/
